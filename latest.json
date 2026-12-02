@@ -1,11 +1,11 @@
 {
-  "version": "1.1.18",
-  "notes": "Marca powered by ULTRA no programa de computador, demonstra\u00e7\u00e3o da Ultra sem a marca da Insider e Ocultar tudo mantendo os ativos com posi\u00e7\u00e3o ou ordem aberta.",
-  "pub_date": "2026-11-23T23:16:15.000Z",
+  "version": "1.1.20",
+  "notes": "Disciplina do Trader pelo Manager, troca autom\u00e1tica de contrato no petr\u00f3leo e nos metais, bandeirinha do idioma, mensagens em ingl\u00eas, loja com recursos pagos e stop das parciais como no MT5.",
+  "pub_date": "2026-12-02T00:57:44.000Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZVZpcU96SlliTG5yTjR4UmJKZ1lMUmQ2aGNTcjB2R2o5bEdNNkhWTkU1YXdObHpWNDZtS3M3Q2hUMk95SGRXeEV6RHg3LzViaDQrQVlOSHRNUTJFWGxKUnlvVTh2bXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDc1MzkyCWZpbGU6SW5zaWRlciBVbHRyYV8xLjEuMThfeDY0LXNldHVwLmV4ZQpwVzZaVGc5VXcrOXJWcGl6d2Q4WGN4WkFTYmxyeTRtdWFzTlY0TW1vcElQUlhWRGhBenkrWEdYc05Hdk9nNEsvc05adzNEOHo0ZnYzNTk2a0NJSjFBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/UltraDevInsider/desktop-releases/26bb0bf1ee20cff274d45a4d220dd6238ebb5847/Insider-Ultra-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZVZpcU96SlliTHNEcEdkTytEYndjbStGSDlVZzJaYUtHcEdPakx4aWNBeHFJQ25TYllUNWc1WElWYjhwVHR1ajlObVBRK3FmZnJSb2V1NU9rd1JNVzVhc2tCQXNZRlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTczMDUzCWZpbGU6SW5zaWRlciBVbHRyYV8xLjEuMjBfeDY0LXNldHVwLmV4ZQpmczM0UDlpSEVPL0dlRGRURk9EME1jaGc2WFhWNjhVWVcwRHNEWE9BWDZFUGN4enJmMTJNdk96R3dGdk1RL05FTEpHc3BTS1RkMzhFL2hWTy8zL2xBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/UltraDevInsider/desktop-releases/afddba6f120effcf0d78f14ceaf4b74822960e70/Insider-Ultra-x64-setup.exe"
     }
   }
 }
