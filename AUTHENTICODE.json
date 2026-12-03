@@ -1,9 +1,9 @@
 {
-  "version": "1.1.20",
+  "version": "1.1.21",
   "status": "Valid",
   "publisher": "CN=INSIDER INVEST SOLUCOES EDUCACIONAIS E FINANCEIRAS LTDA, O=INSIDER INVEST SOLUCOES EDUCACIONAIS E FINANCEIRAS LTDA, L=Belo Horizonte, S=Minas Gerais, C=BR",
   "thumbprint": "908746125C08D7C248EFAE2C86CC77E6E2189D75",
   "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-  "sha256": "13a022ad6f1f0d736e9d8969c62ecc3abb2bf628d0df9b3b0082e254d08fe22b",
+  "sha256": "10b03ae1935e4c6f7b2fe33cbede53a8fa4ca6ca4a40d5f7d5b9554f6a7c7fba",
   "updaterSignatureVerified": true
 }

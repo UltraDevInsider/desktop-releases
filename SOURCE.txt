@@ -1,7 +1,7 @@
-Web source commit: f45d564dc5fd1a1d5c12c3faad8ccf522a1cbe87
-Desktop version: 1.1.20
-Desktop build commit: f45d564d
+Web source commit: eb0d91acca7403fa1936347de1c60da19851f51a
+Desktop version: 1.1.21
+Desktop build commit: 186893a1 (claude/desktop-1-1-21-20261202, montado e assinado no Windows pelo Eduardo)
 Authenticode: Valid; INSIDER INVEST SOLUCOES EDUCACIONAIS E FINANCEIRAS LTDA; timestamp DigiCert SHA256 RSA4096 Timestamp Responder 2026 1
 Updater signature: gerada com a chave de producao existente
-Installer SHA256: 13a022ad6f1f0d736e9d8969c62ecc3abb2bf628d0df9b3b0082e254d08fe22b
-Change: Disciplina do Trader pelo Manager, troca automática de contrato no petróleo e nos metais, bandeirinha do idioma, mensagens em inglês, loja com recursos pagos e stop das parciais como no MT5.
+Installer SHA256: 10b03ae1935e4c6f7b2fe33cbede53a8fa4ca6ca4a40d5f7d5b9554f6a7c7fba
+Change: Nomes dos CFDs no gráfico, Disciplina pelo Manager, loja com recursos pagos, mensagens em inglês e stop das parciais como no MT5.
