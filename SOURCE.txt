@@ -1,7 +1,7 @@
-Web source commit: eb0d91acca7403fa1936347de1c60da19851f51a
-Desktop version: 1.1.21
-Desktop build commit: 186893a1 (claude/desktop-1-1-21-20261202, montado e assinado no Windows pelo Eduardo)
+Web source commit: 611495e5
+Desktop version: 1.1.22
+Desktop build commit: e07a0368 (claude/desktop-1-1-22-20261203, montado e assinado no Windows pelo Eduardo)
 Authenticode: Valid; INSIDER INVEST SOLUCOES EDUCACIONAIS E FINANCEIRAS LTDA; timestamp DigiCert SHA256 RSA4096 Timestamp Responder 2026 1
 Updater signature: gerada com a chave de producao existente
-Installer SHA256: 10b03ae1935e4c6f7b2fe33cbede53a8fa4ca6ca4a40d5f7d5b9554f6a7c7fba
-Change: Nomes dos CFDs no gráfico, Disciplina pelo Manager, loja com recursos pagos, mensagens em inglês e stop das parciais como no MT5.
+Installer SHA256: a0f932aaeaa75c9759d5003a1e9d6fcc40722ed1aa67004962ddaf6d03e7d515
+Change: Indicadores do Creator no gráfico, nomes dos CFDs no gráfico, marca d'água que não invade a régua de preço, Disciplina pelo Manager e loja com recursos pagos.

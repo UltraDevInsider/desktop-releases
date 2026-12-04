@@ -1,11 +1,11 @@
 {
-  "version": "1.1.21",
-  "notes": "Nomes dos CFDs no gr\u00e1fico, Disciplina pelo Manager, loja com recursos pagos, mensagens em ingl\u00eas e stop das parciais como no MT5.",
-  "pub_date": "2026-12-03T11:24:06.000Z",
+  "version": "1.1.22",
+  "notes": "Indicadores do Creator no gr\u00e1fico, nomes dos CFDs no gr\u00e1fico, marca d'\u00e1gua que n\u00e3o invade a r\u00e9gua de pre\u00e7o, Disciplina pelo Manager e loja com recursos pagos.",
+  "pub_date": "2026-12-04T01:34:33.000Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZVZpcU96SlliTG5GR3dQb3dJSEprcXdUMFlzTzRjWHVsZUlBWElHbXdyVnNBNVdkdXdYYnNHNTMvRUxKcnNSK3d3S3pqWjVPS2JHaC9YQzBwQmlqS01XeTlRWU5xVmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MDMzCWZpbGU6SW5zaWRlciBVbHRyYV8xLjEuMjFfeDY0LXNldHVwLmV4ZQpOZG5CbDkrTlhEY3IvUWIwNzNqZzJhUHZQcFpqUXRMTkZaL1NRUnFGQklwYVVPMnFLZTc3MFYzWTNzR0V1a1JkMUVxa0pQd08zZUVXQStLYSs0NmpEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/UltraDevInsider/desktop-releases/7b77e596f1b773d0dbe09b4b584796e99ae14ffe/Insider-Ultra-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZVZpcU96SlliTHZ6cDdLeEk3aE03eGVrNVp2NDJid2VPZ1l2Nm5xY256KzZlMEhjNnRKL1R1NStWVCtGcTJ1R3pzSVU2M2dYQXpYUXZ3QkF3WU5MTVhKazZXU3k4OXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ4MDYyCWZpbGU6SW5zaWRlciBVbHRyYV8xLjEuMjJfeDY0LXNldHVwLmV4ZQpaemdreE5kbmV1Vi9ueUdOZFdmRlA5ZkhBSndjbFpjaHpqWWFBUWtIZGZMUWpTZ3BrYTc2MytaR21FTzJybjh1QkpZVHhIclY1VGl5a3o1SXE1SWJEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/UltraDevInsider/desktop-releases/d451f1548cb0bef76ed8374c0144b717226fc437/Insider-Ultra-x64-setup.exe"
     }
   }
 }
